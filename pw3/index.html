@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="World Trivia — цікаві факти, вікторини та рейтинг гравців з усього світу.">
+    <title>World Trivia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+    <header>
+        <nav aria-label="Головне меню">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section id="home">
+            <h1>World Trivia</h1>
+            <p>World Trivia — сайт для тих, хто любить дізнаватися нове. Читайте цікаві факти,
+                проходьте вікторини за категоріями, змагайтеся з гравцями з різних країн і
+                піднімайтеся в рейтингу.</p>
+        </section>
+
+        <section id="trivia">
+            <h2>Trivia</h2>
+            <article class="trivia-item">
+                <img src="images/octopus.svg" alt="Ілюстрація: помаранчевий восьминіг на синьому тлі">
+                <div>
+                    <h3>Три серця восьминога</h3>
+                    <p>У восьминога три серця: два качають кров через зябра, а третє — по решті тіла.</p>
+                </div>
+            </article>
+            <article class="trivia-item">
+                <img src="images/honey.svg" alt="Ілюстрація: слоїк меду">
+                <div>
+                    <h3>Мед не псується</h3>
+                    <p>Правильно запечатаний мед може зберігатися тисячі років і залишатися їстівним.</p>
+                </div>
+            </article>
+            <article class="trivia-item">
+                <img src="images/war.svg" alt="Ілюстрація: годинник зі стрілками">
+                <div>
+                    <h3>Найкоротша війна</h3>
+                    <p>Англо-занзібарська війна 1896 року тривала приблизно 38–45 хвилин.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="categories">
+            <h2>Categories</h2>
+            <ul class="category-list" aria-label="Список категорій">
+                <li><a href="#categories">Science</a></li>
+                <li><a href="#categories">History</a></li>
+                <li><a href="#categories">Geography</a></li>
+                <li><a href="#categories">Nature</a></li>
+                <li><a href="#categories">Sports</a></li>
+                <li><a href="#categories">Art</a></li>
+            </ul>
+        </section>
+
+        <section id="scores">
+            <h2>Scores</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption class="sr-only">Таблиця найкращих результатів гравців</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Olena K.</td>
+                            <td>980</td>
+                            <td>Ukraine</td>
+                            <td>Science</td>
+                            <td>2026-11-01</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>James R.</td>
+                            <td>945</td>
+                            <td>USA</td>
+                            <td>History</td>
+                            <td>2026-11-02</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Aiko T.</td>
+                            <td>910</td>
+                            <td>Japan</td>
+                            <td>Geography</td>
+                            <td>2026-10-29</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Lukas M.</td>
+                            <td>880</td>
+                            <td>Germany</td>
+                            <td>Nature</td>
+                            <td>2026-10-30</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Sofia P.</td>
+                            <td>860</td>
+                            <td>Poland</td>
+                            <td>Art</td>
+                            <td>2026-11-03</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="subscribe">
+            <h2>Subscribe</h2>
+            <p>Щодня отримуйте нову головоломку на пошту.</p>
+            <button type="button" class="subscribe-btn" aria-label="Підписатися на Puzzle of the Day">
+                Subscribe to Puzzle of the Day
+            </button>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Маєте запитання чи ідею для вікторини? Напишіть нам.</p>
+            <form action="#" method="post">
+                <label for="name">Ім'я</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Повідомлення</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia. Усі права захищено.</p>
+    </footer>
+</body>
+
+</html>
